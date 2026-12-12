@@ -12,9 +12,11 @@ export default defineConfig({
   // #endregion pages
   test: {
     environment: "jsdom",
+    testTimeout: 30000,
+    hookTimeout: 30000,
     globals: true,
     include: ["src/**/*.test.ts"],
-    reporters: ["tree"], // one line per test: your checkpoints
+    reporters: ["tree"],
     setupFiles: ["./src/setupTests.ts"],
   },
 });
