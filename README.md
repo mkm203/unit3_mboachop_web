@@ -28,7 +28,3 @@ npm run build      # type-check, then production build of both pages in dist/
 | `exercises/exNN/` | lecturer copy: the solution of each "Try it" exercise and its acceptance test, as files to copy over the project |
 | `pitfalls/` | the wrong versions quoted in the pitfall boxes and the debugging corner |
 
-Copied from Unit 2 (final state): everything except its `steps/`, `exercises/`
-and `pitfalls/`, unchanged. Changed: `package.json` and the lock file (version
-0.3.0 only: no new package), `vite.config.ts` (a second page in the build),
-this README.
